@@ -1,8 +1,6 @@
 # DnD Trading
 
-A Windows desktop application developed for a stationery distribution business as part of a University of KwaZulu-Natal team project in 2025.
-
-The application brings customer, supplier, product, order, payment, and reporting workflows into one Windows Forms interface. It is the desktop component of the DnD Trading project; the [companion website](https://github.com/DarianRobert/DnD-Trading-Website) provides the web interface.
+Our university team built this Windows desktop app for a stationery distributor in 2025. It brings customer and supplier records, products, orders, payments and reports into one Windows Forms application. The [companion website](https://github.com/DarianRobert/DnD-Trading-Website) is in a separate repository.
 
 ## Technology
 
